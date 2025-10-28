@@ -1,5 +1,5 @@
 
-# NESC WebApp (Nigeria eSoccer Championship)
+# NESA WebApp (Naija eSoccer Arena)
 
 This is a ready-to-upload, GitHub-ready local Flask project for the Nigeria eSoccer Championship registration site and admin dashboard.
 
