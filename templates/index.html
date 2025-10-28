@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Naija eSoccer Arena</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Naija eSoccer Arena</div>
+    <nav>
+      <a href="/" class="active">Home</a>
+      <a href="../templates/about.html">About</a>
+      <a href="../templates/contact.html">Contact</a>
+      <a href="../templates/admin.html">Admin</a>
+    </nav>
+    <button class="hamburger" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Play. Compete. Become Legend.</h2>
+        <p>Register to compete in Nigeria's largest eFootball tournament. Top players from five regions will battle in Abuja for a ₦10,000,000 prize pool.</p>
+        <div style="margin-top:18px">
+          <a class="cta" href="#form">Register Now</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section id="form" class="section">
+        <h3>Player Registration</h3>
+        <form action="/register" method="post" class="form">
+          <label>Full Name</label>
+          <input name="fullname" required>
+          <label>Email</label>
+          <input type="email" name="email" required>
+          <label>Phone</label>
+          <input name="phone" required>
+          <label>Age</label>
+          <input type="number" name="age" min="13" max="70" required>
+          <label>Region</label>
+          <select name="region" required>
+            <option value="">-- choose --</option>
+            <option>Lagos</option>
+            <option>Abuja</option>
+            <option>Kano</option>
+            <option>Benin City</option>
+            <option>Port Harcourt</option>
+          </select>
+          <label>Platform</label>
+          <select name="platform" required>
+            <option value="">-- choose --</option>
+            <option>PS5</option>
+            <option>PS4</option>
+            <option>Mobile</option>
+          </select>
+          <label>Gamer Tag</label>
+          <input name="gamer_tag" required>
+          <button type="submit" class="btn-primary">Proceed to Payment</button>
+        </form>
+      </section>
+
+      <section class="section grid">
+        <div class="card"><h4>₦10M Prize Pool</h4><p class="muted">Top placements will share the prize pool. Sponsors fund additional awards.</p></div>
+        <div class="card"><h4>Regional Qualifiers</h4><p class="muted">Lagos, Abuja, Kano, Benin City & Port Harcourt — hybrid format.</p></div>
+        <div class="card"><h4>Live Streams</h4><p class="muted">All regionals and the Grand Finale will be livestreamed to social platforms.</p></div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div>© 2025 Nigeria eSport Arena</div>
+      <div class="social-links">
+        <a href="#" title="Instagram">IG (placeholder)</a>
+        <a href="#" title="Facebook">FB (placeholder)</a>
+        <a href="#" title="X">X (placeholder)</a>
+        <a href="#" title="TikTok">TikTok (placeholder)</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

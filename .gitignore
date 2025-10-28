@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+nesc.db
+participants_export.csv
+/*.sqlite3
+.DS_Store

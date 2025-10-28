@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script>
+    async function mark(id, status){ const res = await fetch('/admin/mark/'+id+'/'+status, {method:'POST'}); if(res.ok) location.reload(); else alert('Failed'); }
+  </script>
+</head>
+<body>
+  <main class="container">
+    <h1>Admin Dashboard</h1>
+    <div class="section">
+      <form method="post" style="margin-bottom:12px"><label>Admin Password</label><input type="password" name="password"><button class="btn-primary" type="submit" style="margin-left:8px">Enter</button></form>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+        <div>Registrations: {{total}}</div>
+        <div>Paid: {{paid_count}}</div>
+        <div>Revenue (₦): {{revenue}}</div>
+        <div><a href="/admin/export" class="cta">Export CSV</a></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <table class="table">
+        <thead><tr><th>ID</th><th>Name</th><th>Region</th><th>Platform</th><th>Gamer Tag</th><th>Payment</th><th>Action</th></tr></thead>
+        <tbody>
+        {% for p in participants %}
+          <tr><td>{{p.id}}</td><td>{{p.fullname}}</td><td>{{p.region}}</td><td>{{p.platform}}</td><td>{{p.gamer_tag}}</td><td>{{p.payment_status}}</td><td><button onclick="mark({{p.id}},'paid')">Mark Paid</button> <button onclick="mark({{p.id}},'pending')">Pending</button></td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="site-footer">© 2025 Nigeria eSport Arena</footer>
+  </main>
+</body>
+</html>

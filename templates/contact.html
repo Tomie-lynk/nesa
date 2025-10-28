@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact - Nigeria eSoccer Championship</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Nigeria eSoccer Championship 2025</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact" class="active">Contact</a>
+      <a href="/admin">Admin</a>
+    </nav>
+    <button class="hamburger" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="section center">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you. Reach out with any questions, sponsorship inquiries, or media requests.</p>
+      <div class="social-links" style="margin-top:12px">
+        <a href="#" title="Instagram">IG (placeholder)</a>
+        <a href="#" title="Facebook">FB (placeholder)</a>
+        <a href="#" title="X">X (placeholder)</a>
+        <a href="#" title="TikTok">TikTok (placeholder)</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Send Us a Message</h2>
+      <form action="/contact" method="post" class="form">
+        <label>Full Name</label>
+        <input name="fullname" required>
+        <label>Email</label>
+        <input type="email" name="email" required>
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+      <p style="text-align:center;color:#9aa8b2;margin-top:12px">For urgent matters, email <strong>info@nigeriaesoccer.com</strong></p>
+    </section>
+
+    <footer class="site-footer">
+      <div>© 2025 Nigeria eSport Arena</div>
+      <div class="social-links">
+        <a href="#">IG (placeholder)</a>
+        <a href="#">FB (placeholder)</a>
+        <a href="#">X (placeholder)</a>
+        <a href="#">TikTok (placeholder)</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
